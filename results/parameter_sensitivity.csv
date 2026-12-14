@@ -1,0 +1,7 @@
+Algorithm,Parameter,Runtime (s),Hard,Soft,Total Cost
+GA,mutation_rate=0.05,11.54,18,7499,25499
+GA,mutation_rate=0.1,12.99,17,9445,26445
+GA,mutation_rate=0.2,14.76,16,9337,25337
+SA,cooling_rate=0.985,4.81,62,3809,65809
+SA,cooling_rate=0.995,4.89,60,4326,64326
+SA,cooling_rate=0.998,5.25,67,3950,70950

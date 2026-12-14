@@ -1,0 +1,91 @@
+teacher_id,teacher_name,employment_type,teaches_ug,teaches_grad,available_days,preferences_and_constraints
+T_001,Dawood,Visiting (VFM),True,False,"Tue,Thu,Wed",None (Missing)
+T_002,Dr Yasir Iftihar,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_003,Dr. Abdul Hafeez,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_004,Dr. Amin Ullah,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_005,Dr. Ansar Siddique,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_006,Dr. Aroosa,Visiting (VFM),True,False,"Thu,Wed,Tue",Only available on assigned visiting days; avoid 08:30 slot
+T_007,Dr. Asif Masood,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_008,Dr. Azeem (IPFP),Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_009,Dr. Fatima Siddiqui,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_010,Dr. Hafsa Faiz,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_011,Dr. Iqra Shahid,Visiting (VFM),True,False,"Mon,Fri,Tue",Only available on assigned visiting days; avoid 08:30 slot
+T_012,Dr. Iram Noreen,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_013,Dr. Junaid,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_014,Dr. Junaid Nasir,Permanent (PFM),True,True,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_015,Dr. Khawaja Qasim,Permanent (PFM),True,True,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_016,Dr. Khurram Jaffry,Visiting (VFM),True,False,"Fri,Wed,Mon",Only available on assigned visiting days; avoid 08:30 slot
+T_017,Dr. M Saqib Sohail,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_018,Dr. Nadeem Sarwar,Permanent (PFM),True,True,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_019,Dr. Rabia Abrar,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible
+T_020,Dr. Sadia Akhter,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_021,Dr. Shahid Mehmood,Permanent (PFM),True,True,"Mon,Tue,Wed,Thu,Fri",
+T_022,Dr. Yasir Iftikhar,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_023,Dr.Azeem(IPFP),Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_024,Dr.Samman Javed(MS Faculty),Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible
+T_025,Hafiz M Hassan Ameer,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_026,Hussain Khawar,Visiting (VFM),True,False,"Wed,Fri,Thu",Only available on assigned visiting days; avoid 08:30 slot
+T_027,M Umar Tariq,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_028,M. Moavia Nadeem,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_029,MS. Iqra Nazir,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_030,Mr. Abdul Qadir,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_031,Mr. Dawood Akram,Visiting (VFM),True,False,"Tue,Wed,Mon",Only available on assigned visiting days; avoid 08:30 slot
+T_032,Mr. Faran Aslam,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_033,Mr. Humaid Atif,Permanent (PFM),True,True,"Mon,Tue,Wed,Thu,Fri",
+T_034,Mr. Husnain Iqbal,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_035,Mr. M. Sauood,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_036,Mr. Mudassar,Visiting (VFM),True,False,"Wed,Thu,Fri",Only available on assigned visiting days; avoid 08:30 slot
+T_037,Mr. Noman Sarwar,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_038,Mr. Rizwan Kahlid,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_039,Mr. Rizwan Khalid,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_040,Mr. Sauood,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_041,Mr. Sohaib Saleem,Visiting (VFM),True,False,"Wed,Tue,Fri",None (Missing)
+T_042,Mr. Tahir Iqbal,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_043,Mr. Talha,Permanent (PFM),False,True,"Mon,Tue,Wed,Thu,Fri",Evening grad classes only (18:00-21:00)
+T_044,Mr. Umair Shafique,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No early morning (08:30-09:25)
+T_045,Mr. Waqas Jamil,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_046,Mr. Zafar Ali Khan,Visiting (VFM),True,False,"Fri,Tue,Wed",Only available on assigned visiting days; avoid 08:30 slot
+T_047,Mr. Zahid,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_048,Mr. Zahid Bashir,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_049,Mr. Zunnurain Hussain,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_050,Ms. Ammara Abdullah,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_051,Ms. Aneeqa Naeem,Visiting (VFM),True,False,"Thu,Wed,Fri",Only available on assigned visiting days; avoid 08:30 slot
+T_052,Ms. Anna Bashir,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible
+T_053,Ms. Aqsa,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_054,Ms. Aqsa Javed,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_055,Ms. Asma Riffat,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_056,Ms. Farwa Khalid,Visiting (VFM),True,False,"Mon,Tue,Fri",Only available on assigned visiting days; avoid 08:30 slot
+T_057,Ms. Hoor Fatima Yousaf,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_058,Ms. Maryam Shabbir,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_059,Ms. Mehak Yaseen,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_060,Ms. Mehreen,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_061,Ms. Mehreen Tariq,Visiting (VFM),True,False,"Mon,Tue,Wed",None (Missing)
+T_062,Ms. Munazza Sher,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_063,Ms. Nadia Shakir,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_064,Ms. Noor Fatima,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_065,Ms. Nosheen Hussain,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_066,Ms. Rabia Masood,Visiting (VFM),True,False,"Thu,Fri,Mon",Only available on assigned visiting days; avoid 08:30 slot
+T_067,Ms. Ramshah,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Admin duty Tue 11:30-13:25
+T_068,Ms. Rida Fatima,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_069,Ms. Sarah Chaudhry,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_070,Ms. Sidra Arshad Khan,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_071,Ms. Sobia Kanwal,Visiting (VFM),True,False,"Fri,Wed,Thu",Only available on assigned visiting days; avoid 08:30 slot
+T_072,Ms. Somia Saif,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible
+T_073,Ms. Summaira Nosheen,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_074,Ms. Sundas,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_075,Ms. Sundas Asghar,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible
+T_076,Ms. Tooba,Visiting (VFM),True,False,"Thu,Wed,Mon",Only available on assigned visiting days; avoid 08:30 slot
+T_077,Ms. Warda Mazhar,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_078,Ms. Zoobia Fatima,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_079,Ms.Aneeqa Naeem,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible
+T_080,Ms.Asma Riffat,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_081,NEW PFM,Visiting (VFM),True,False,"Mon,Fri,Thu",None (Missing)
+T_082,ODL Instructor,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_083,Prof. Dr. Abdul Hafeez,Permanent (PFM),False,True,"Mon,Tue,Wed,Thu,Fri",Evening grad classes only (18:00-21:00)
+T_084,Prof. Dr. Ansar Siddique,Permanent (PFM),False,True,"Mon,Tue,Wed,Thu,Fri",Evening grad classes only (18:00-21:00)
+T_085,Prof. Dr. Asif Masood,Permanent (PFM),False,True,"Mon,Tue,Wed,Thu,Fri",Evening grad classes only (18:00-21:00)
+T_086,Prof. Dr. Iram Noreen,Permanent (PFM),False,True,"Mon,Tue,Wed,Thu,Fri",Evening grad classes only (18:00-21:00)
+T_087,Umer Hameed,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",No last slot (16:30-17:25)
+T_088,Waqar Gul,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",MS/PhD research window Thu afternoon
+T_089,Zoobia,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",
+T_090,Zulkifl Hasan,Permanent (PFM),True,False,"Mon,Tue,Wed,Thu,Fri",Flexible

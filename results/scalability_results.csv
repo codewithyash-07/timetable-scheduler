@@ -1,0 +1,4 @@
+Scale,Fraction,GA_Runtime,SA_Runtime,GA_Hard,SA_Hard,GA_Soft,SA_Soft
+50% (13 secs / 151 events),50,3.46,2.03,0,7,3541,2427
+75% (19 secs / 201 events),75,5.4,2.91,0,18,5144,3352
+100% (26 secs / 253 events),100,13.04,3.97,17,72,9445,4326

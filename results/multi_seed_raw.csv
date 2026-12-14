@@ -1,0 +1,11 @@
+Algorithm,Seed,Runtime (s),Hard Violations,Soft Penalty,Total Cost
+Genetic Algorithm (GA),10,22.39,19,8780,27780
+Simulated Annealing (SA),10,7.13,76,3564,79564
+Genetic Algorithm (GA),20,20.78,17,9007,26007
+Simulated Annealing (SA),20,4.96,63,3915,66915
+Genetic Algorithm (GA),30,19.73,16,8605,24605
+Simulated Annealing (SA),30,5.3,68,4223,72223
+Genetic Algorithm (GA),42,19.57,17,9222,26222
+Simulated Annealing (SA),42,4.89,60,4326,64326
+Genetic Algorithm (GA),99,19.01,18,9063,27063
+Simulated Annealing (SA),99,4.89,66,3897,69897

@@ -1,0 +1,18 @@
+room_id,room_type,capacity
+B1,Lecture Hall,50
+B2,Lecture Hall,50
+E-L,Lab,45
+F2,Lecture Hall,50
+F3,Lecture Hall,50
+F4,Lecture Hall,50
+F5,Lecture Hall,50
+FT4,Lecture Hall,50
+FT5,Lecture Hall,50
+FT7,Lecture Hall,50
+NW-L,Lab,45
+PL1,Lab,45
+PL2,Lab,45
+SL1,Lab,45
+SL2,Lab,45
+T6,Lecture Hall,50
+ONLINE,Online,100

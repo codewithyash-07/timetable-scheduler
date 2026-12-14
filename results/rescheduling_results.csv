@@ -1,0 +1,3 @@
+Scenario,Affected Events,Repair Runtime (s),Perturbation Penalty,Post-Repair Hard Violations
+Room Closure (Room F4),14,0.0049,173,16
+Teacher Absence (Mr. Husnain Iqbal),5,0.0,14,16

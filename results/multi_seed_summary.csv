@@ -1,0 +1,3 @@
+Algorithm,Mean_Runtime,Std_Runtime,Mean_Hard,Min_Hard,Mean_Soft,Min_Soft,Mean_Total_Cost,Std_Total_Cost
+Genetic Algorithm (GA),20.3,1.33,17.4,16,8935.4,8605,26335.4,1197.0
+Simulated Annealing (SA),5.43,0.96,66.6,60,3985.0,3564,70585.0,5840.01
